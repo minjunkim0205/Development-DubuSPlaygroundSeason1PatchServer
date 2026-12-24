@@ -125,8 +125,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 4407,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/required/QuitOnDisconnect-1.0.1.jar",
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/QuitOnDisconnect-1.0.1.jar",
             "MD5": "3f27a0c956961120845904fd5d48a559"
+          },
+          "required": {
+            "value": false
           }
         },
         {
