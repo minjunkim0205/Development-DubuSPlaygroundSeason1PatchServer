@@ -7,7 +7,11 @@
     "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
     "address": "minjunkim0205.iptime.org:25565",
     "mainServer": true,
-    "autoconnect": true
+    "autoconnect": true,
+    "javaOptions": {
+      "supported": ">=25.x",
+      "suggestedMajor": 25
+    }
   },
   "fabric": {
     "version": "0.19.3"
