@@ -1,6 +1,6 @@
-# DubuSPlayground Nebula 배포 관리
+# DubuSPlayground 배포 관리
 
-이 프로젝트는 Helios Launcher용 `distribution.json`을 생성하는 Nebula 작업 폴더입니다.
+이 프로젝트는 Helios Launcher용 `distribution.json`을 생성하는 Dubu 작업 폴더입니다. 오픈소스 [dscalzi/Nebula](https://github.com/dscalzi/Nebula)(MIT)를 기반으로 합니다.
 
 현재 서버 설정은 다음 기준으로 맞춰져 있습니다.
 
@@ -13,7 +13,21 @@
 | Fabric Loader | `0.19.3` |
 | 서버 접속 주소 | `{server_ip}:25565` |
 | 파일 다운로드 주소 | `http://{server_ip}:9090/` |
-| Nebula 루트 | `NebulaRoot` |
+| Dubu 루트 | `DubuRoot` |
+
+## 처음 설치
+
+새 PC에서 저장소를 받은 뒤 한 번만 진행합니다.
+
+1. Node.js 22를 설치합니다. (`.nvmrc` 기준)
+2. 프로젝트 루트에서 패키지를 설치하고 `.env`를 만듭니다.
+
+```powershell
+npm.cmd ci
+Copy-Item .env.example .env
+```
+
+3. `.env`의 `ROOT`가 `DubuRoot`인지, `BASE_URL`이 실제 파일 다운로드 주소인지 확인합니다.
 
 ## 가장 자주 쓰는 명령
 
@@ -42,7 +56,13 @@ PowerShell에서 `npm`이 실행 정책 때문에 막히면 `npm.cmd`를 사용�
 ```text
 .
 ├─ .env
-├─ NebulaRoot/
+├─ .env.example
+├─ Caddyfile
+├─ run-caddy.bat
+├─ caddy_windows_amd64.exe
+├─ package.json
+├─ src/
+├─ DubuRoot/
 │  ├─ distribution.json
 │  ├─ meta/
 │  │  └─ distrometa.json
@@ -59,25 +79,23 @@ PowerShell에서 `npm`이 실행 정책 때문에 막히면 `npm.cmd`를 사용�
 │        └─ libraries/
 ```
 
-`.env`는 Nebula 실행 설정입니다. 이 파일은 `.gitignore`에 들어가 있으므로 보통 Git에 올라가지 않습니다.
-다른 PC에서 새로 받을 때는 `.env.example`을 복사해서 `.env`를 만들고, 필요한 값만 자기 환경에 맞게 바꿉니다.
+`.env`는 Dubu 실행 설정입니다. 이 파일은 `.gitignore`에 들어가 있으므로 보통 Git에 올라가지 않습니다.
+만드는 방법은 [처음 설치](#처음-설치)를 참고합니다.
 
-```powershell
-Copy-Item .env.example .env
-```
+`src/`는 `distribution.json`을 생성하는 도구의 TypeScript 소스입니다.
 
-`NebulaRoot/distribution.json`은 Helios Launcher가 읽는 최종 배포 파일입니다.
+`DubuRoot/distribution.json`은 Helios Launcher가 읽는 최종 배포 파일입니다.
 
-`NebulaRoot/repo/`는 Fabric Loader와 라이브러리처럼 런처가 다운로드해야 하는 파일들이 저장되는 캐시/배포 폴더입니다.
+`DubuRoot/repo/`는 Fabric Loader와 라이브러리처럼 런처가 다운로드해야 하는 파일들이 저장되는 캐시/배포 폴더입니다.
 
 ## 모드 추가 방법
 
 Fabric 모드 `.jar` 파일은 아래 폴더 중 하나에 넣습니다.
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/fabricmods/required/
-NebulaRoot/servers/DubuSPlayground-26.2/fabricmods/optionalon/
-NebulaRoot/servers/DubuSPlayground-26.2/fabricmods/optionaloff/
+DubuRoot/servers/DubuSPlayground-26.2/fabricmods/required/
+DubuRoot/servers/DubuSPlayground-26.2/fabricmods/optionalon/
+DubuRoot/servers/DubuSPlayground-26.2/fabricmods/optionaloff/
 ```
 
 대부분의 서버 필수 모드는 `required`에 넣으면 됩니다.
@@ -101,13 +119,13 @@ npm.cmd run start -- generate distro
 예를 들어 클라이언트의 `config/example.toml`로 들어가야 하는 파일이면:
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/files/config/example.toml
+DubuRoot/servers/DubuSPlayground-26.2/files/config/example.toml
 ```
 
 리소스팩을 같이 배포해야 하면:
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/files/resourcepacks/팩파일.zip
+DubuRoot/servers/DubuSPlayground-26.2/files/resourcepacks/팩파일.zip
 ```
 
 파일을 넣은 뒤 다시 생성합니다.
@@ -126,10 +144,10 @@ npm.cmd run start -- generate distro
 배포할 파일 위치:
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/files/options.txt
+DubuRoot/servers/DubuSPlayground-26.2/files/options.txt
 ```
 
-`NebulaRoot/servers/DubuSPlayground-26.2/servermeta.json`의 최상위에 아래처럼 설정합니다.
+`DubuRoot/servers/DubuSPlayground-26.2/servermeta.json`의 최상위에 아래처럼 설정합니다.
 
 ```json
 "untrackedFiles": [
@@ -158,7 +176,7 @@ npm.cmd run start -- generate distro
 서버 아이콘은 아래 폴더에 `.png` 또는 `.jpg`로 넣습니다.
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/server-icon.png
+DubuRoot/servers/DubuSPlayground-26.2/server-icon.png
 ```
 
 파일 이름은 꼭 `server-icon.png`일 필요는 없지만, 관리하기 쉽게 이 이름을 추천합니다.
@@ -180,7 +198,7 @@ http://{server_ip}:9090/servers/DubuSPlayground-26.2/server-icon.png
 서버 이름, 설명, 접속 주소, 자동 접속 여부는 이 파일에서 수정합니다.
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/servermeta.json
+DubuRoot/servers/DubuSPlayground-26.2/servermeta.json
 ```
 
 현재 핵심 값:
@@ -213,7 +231,7 @@ RSS는 런처에 뉴스/공지 목록을 띄우는 용도입니다.
 현재는 사용하지 않도록 비워져 있습니다.
 
 ```text
-NebulaRoot/meta/distrometa.json
+DubuRoot/meta/distrometa.json
 ```
 
 공지 사이트나 RSS 피드가 생기면 `rss`에 주소를 넣으면 됩니다.
@@ -228,7 +246,7 @@ NebulaRoot/meta/distrometa.json
 
 ## 웹서버에 올려야 하는 것
 
-`BASE_URL`이 `http://{server_ip}:9090/`이므로, 웹서버의 루트 경로가 `NebulaRoot` 내용을 그대로 제공해야 합니다.
+`BASE_URL`이 `http://{server_ip}:9090/`이므로, 웹서버의 루트 경로가 `DubuRoot` 내용을 그대로 제공해야 합니다.
 
 즉 브라우저에서 아래 주소들이 접근 가능해야 합니다.
 
@@ -238,25 +256,27 @@ http://{server_ip}:9090/repo/...
 http://{server_ip}:9090/servers/DubuSPlayground-26.2/...
 ```
 
-웹서버에 올릴 대상은 `NebulaRoot` 폴더 안의 내용입니다.
+이 PC에서 Caddy를 실행하면 `DubuRoot`를 바로 제공하므로 따로 업로드할 필요가 없습니다.
+
+다른 PC의 웹서버로 운영할 때만 `DubuRoot` 폴더 안의 아래 내용을 올립니다.
 
 ```text
-NebulaRoot/distribution.json
-NebulaRoot/repo/
-NebulaRoot/servers/
+DubuRoot/distribution.json
+DubuRoot/repo/
+DubuRoot/servers/
 ```
 
 `schemas`와 `meta`는 런처 다운로드에는 보통 필요하지 않지만, 서버 관리용으로 같이 백업해두면 좋습니다.
 
 ### Caddy로 웹서버 실행
 
-이 프로젝트는 Python 웹서버를 쓰지 않고 Caddy로 `NebulaRoot`를 그대로 제공합니다.
+이 프로젝트는 Python 웹서버를 쓰지 않고 Caddy로 `DubuRoot`를 그대로 제공합니다.
 
-저장소 루트의 `Caddyfile`은 아래처럼 `NebulaRoot`를 웹 루트로 잡습니다.
+저장소 루트의 `Caddyfile`은 아래처럼 `DubuRoot`를 웹 루트로 잡습니다.
 
 ```caddyfile
 :9090 {
-	root * ./NebulaRoot
+	root * ./DubuRoot
 	file_server
 }
 ```
@@ -264,10 +284,12 @@ NebulaRoot/servers/
 프로젝트 루트에서 실행합니다.
 
 ```powershell
-caddy run
+.\run-caddy.bat
 ```
 
-테스트용으로 9090번 포트를 쓰려면 `Caddyfile`의 첫 줄을 `:9090 {`로 두고 아래 주소로 확인합니다.
+저장소에 있는 `caddy_windows_amd64.exe`를 사용하므로 Caddy를 따로 설치하지 않아도 됩니다.
+
+실행한 뒤 같은 PC의 브라우저에서 아래 주소로 확인합니다.
 
 ```text
 http://localhost:9090/distribution.json
@@ -282,7 +304,7 @@ http://localhost:9090/distribution.json
 npm.cmd run start -- generate distro
 ```
 
-3. `NebulaRoot` 안의 변경된 파일을 웹서버에 업로드합니다.
+3. 이 PC에서 Caddy로 운영하면 실행 중인지만 확인합니다. 다른 PC의 웹서버로 운영하면 `DubuRoot` 안의 변경된 파일을 업로드합니다.
 4. 브라우저에서 `http://{server_ip}:9090/distribution.json`이 열리는지 확인합니다.
 5. Helios Launcher에서 서버 목록과 다운로드가 정상인지 확인합니다.
 
@@ -293,7 +315,7 @@ npm.cmd run start -- generate distro
 서버 폴더에 `.png` 또는 `.jpg` 아이콘이 없다는 뜻입니다.
 
 ```text
-NebulaRoot/servers/DubuSPlayground-26.2/server-icon.png
+DubuRoot/servers/DubuSPlayground-26.2/server-icon.png
 ```
 
 위치에 아이콘을 넣고 다시 생성합니다.
@@ -304,7 +326,7 @@ NebulaRoot/servers/DubuSPlayground-26.2/server-icon.png
 
 모드 파일이 `fabricmods/required`, `fabricmods/optionalon`, `fabricmods/optionaloff` 중 하나에 들어갔는지 확인합니다.
 
-웹서버에 변경된 `distribution.json`과 모드 파일이 같이 올라갔는지 확인합니다.
+다른 PC의 웹서버로 운영한다면 변경된 `distribution.json`과 모드 파일이 같이 올라갔는지 확인합니다.
 
 ### 다운로드가 실패함
 
@@ -316,7 +338,7 @@ NebulaRoot/servers/DubuSPlayground-26.2/server-icon.png
 http://{server_ip}:9090/repo/lib/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar
 ```
 
-안 열리면 웹서버 루트가 `NebulaRoot`와 맞지 않거나 파일 업로드가 빠진 것입니다.
+안 열리면 Caddy가 실행 중인지, 웹서버 루트가 `DubuRoot`인지 확인합니다. 다른 PC의 웹서버로 운영한다면 파일 업로드가 빠졌는지도 확인합니다.
 
 ### `npm`이 PowerShell에서 막힘
 
@@ -336,12 +358,23 @@ npm.cmd run start -- generate distro
 }
 ```
 
-그 다음 캐시까지 새로 받고 싶으면:
+그 다음 다시 생성하면 새 버전 파일을 자동으로 받습니다.
 
 ```powershell
-npm.cmd run start -- generate distro --invalidateCache
+npm.cmd run start -- generate distro
 ```
+
+같은 버전의 파일을 새로 받고 싶으면 `DubuRoot/repo/`에서 해당 버전 파일을 지운 뒤 다시 생성합니다.
+`--invalidateCache` 옵션은 Forge에만 적용되며 Fabric에는 효과가 없습니다.
 
 ## 모드 업데이트 방법
 
-업데이트할 때는 모드 파일만 교체하지 말고 항상 `distribution.json`을 다시 생성해야 합니다. Nebula가 파일 크기와 MD5를 기록하기 때문에, JSON이 오래되면 런처 다운로드 검증이 실패할 수 있습니다.
+1. 모드 폴더에서 이전 버전 `.jar`를 지웁니다. 남겨 두면 이전 버전과 새 버전이 함께 배포됩니다.
+2. 새 버전 `.jar`를 같은 폴더에 넣습니다.
+3. `distribution.json`을 다시 생성합니다.
+
+```powershell
+npm.cmd run start -- generate distro
+```
+
+모드 파일만 교체하고 끝내면 안 됩니다. Dubu가 파일 크기와 MD5를 기록하기 때문에, JSON이 오래되면 런처 다운로드 검증이 실패할 수 있습니다.

@@ -1,4 +1,4 @@
 :9090 {
-	root * ./NebulaRoot
+	root * ./DubuRoot
 	file_server
 }

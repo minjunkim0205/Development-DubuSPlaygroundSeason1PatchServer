@@ -4,7 +4,7 @@ import { Distribution } from 'helios-distribution-types'
 import { SpecModelStructure } from './SpecModelStructure.js'
 import { ServerStructure } from './Server.struct.js'
 import { join, resolve } from 'path'
-import { DistroMeta, getDefaultDistroMeta } from '../../model/nebula/DistroMeta.js'
+import { DistroMeta, getDefaultDistroMeta } from '../../model/dubu/DistroMeta.js'
 import { addSchemaToObject, SchemaTypes } from '../../util/SchemaUtil.js'
 import { LoggerUtil } from '../../util/LoggerUtil.js'
 

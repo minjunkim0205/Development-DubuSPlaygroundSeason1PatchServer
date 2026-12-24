@@ -1,5 +1,5 @@
 {
-  "name": "nebula",
+  "name": "dubu",
   "version": "0.1.0",
   "description": "Utility package to generate a distribution.json for Helios.",
   "type": "module",
@@ -19,7 +19,7 @@
   },
   "keywords": [
     "helios",
-    "nebula",
+    "dubu",
     "distribution"
   ],
   "author": "Daniel Scalzi",
