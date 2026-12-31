@@ -100,6 +100,56 @@
           ]
         },
         {
+          "id": "squeek.appleskin:appleskin:3.0.10+mc26.2@jar",
+          "name": "AppleSkin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 181627,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionaloff/appleskin-fabric-mc26.2-3.0.10.jar",
+            "MD5": "5aa3c692cc889ef4844b1412d6b86c40"
+          },
+          "required": {
+            "value": false,
+            "def": false
+          }
+        },
+        {
+          "id": "me.cominixo:betterf3:19.0.1@jar",
+          "name": "BetterF3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 719166,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/BetterF3-19.0.1-Fabric-26.2.jar",
+            "MD5": "5e99ecbecbea4a77f1f552e8f0714d33"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "dzwdz.chat_heads:chat_heads:1.3.8@jar",
+          "name": "Chat Heads",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 98683,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/chat_heads-1.3.8-fabric-26.1.jar",
+            "MD5": "eb7ca251da5e6c0c566295a47646f7ee"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "me.shedaniel.autoconfig.example:cloth-config:26.2.171@jar",
+          "name": "Cloth Config v26.2",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1136028,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/required/cloth-config-26.2.171.jar",
+            "MD5": "9acd9fc5ea2ea0c8c430fea8888e0802"
+          }
+        },
+        {
           "id": "generated.fabricmod:fabric-api:0.156.0+26.2@jar",
           "name": "Fabric API",
           "type": "FabricMod",
@@ -120,6 +170,40 @@
           }
         },
         {
+          "id": "com.terraformersmc:modmenu:20.0.5@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 858928,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/required/modmenu-20.0.5.jar",
+            "MD5": "48f1b124f9875316105d8b233e46133f"
+          }
+        },
+        {
+          "id": "generated.fabricmod:morechathistory:2.0.0@jar",
+          "name": "More Chat History",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3773,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionaloff/morechathistory-2.0.0.jar",
+            "MD5": "89baaf10d39c96e70460765738afb201"
+          },
+          "required": {
+            "value": false,
+            "def": false
+          }
+        },
+        {
+          "id": "generated.fabricmod:placeholder-api:3.1.0-beta.1+26.2@jar",
+          "name": "Placeholder API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 254973,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/required/placeholder-api-3.1.0-beta.1+26.2.jar",
+            "MD5": "2acee95d87c4e626781880017e3ee03d"
+          }
+        },
+        {
           "id": "com.dubu.quitondisconnect:quit-on-disconnect:1.0.1@jar",
           "name": "Quit On Disconnect",
           "type": "FabricMod",
@@ -127,6 +211,33 @@
             "size": 4407,
             "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/QuitOnDisconnect-1.0.1.jar",
             "MD5": "3f27a0c956961120845904fd5d48a559"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "dev.tr7zw.skinlayers:skinlayers3d:1.12.0@jar",
+          "name": "3d-Skin-Layers",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1893026,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionaloff/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+            "MD5": "daa5d486f6f6e33c8ad3ecf0c9c238a8"
+          },
+          "required": {
+            "value": false,
+            "def": false
+          }
+        },
+        {
+          "id": "com.huaxiaosheng.spapacks.platform:spa_packs:2.1.0+26.2@jar",
+          "name": "SmoothPlayerAnimations",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 772397,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/SmoothPlayerAnimations_Fabric_26.2_2.1.0.jar",
+            "MD5": "eb9eda3d3e7a258cfa989bdc08d975c9"
           },
           "required": {
             "value": false
@@ -143,6 +254,32 @@
           }
         },
         {
+          "id": "com.sonicether.soundphysics:sound_physics_remastered:1.5.5+26.2@jar",
+          "name": "Sound Physics Remastered",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 205779,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/sound-physics-remastered-fabric-1.5.5+26.2.jar",
+            "MD5": "cca3e8bf1742a465e42c64032c349714"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "io.github.a5b84.statuseffectbars:status-effect-bars:1.0.12@jar",
+          "name": "Status Effect Bars",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 44942,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/status-effect-bars-1.0.12.jar",
+            "MD5": "2704d24a6d9d3bd38c4fe77d5fe88126"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
           "id": "de.maxhenkel:voicechat:2.6.21+26.2@jar",
           "name": "Simple Voice Chat",
           "type": "FabricMod",
@@ -153,13 +290,29 @@
           }
         },
         {
-          "id": "options.txt",
-          "name": "options.txt",
-          "type": "File",
+          "id": "xaero.minimap:xaerominimap:26.6.3@jar",
+          "name": "Xaero's Minimap",
+          "type": "FabricMod",
           "artifact": {
-            "size": 6040,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/options.txt",
-            "path": "options.txt"
+            "size": 2225165,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/xaerominimap-fabric-26.2-26.6.3.jar",
+            "MD5": "2702d698c802dda27fef5918fb6e0c2e"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "xaero.map:xaeroworldmap:1.47.3@jar",
+          "name": "Xaero's World Map",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1484670,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/xaeroworldmap-fabric-26.2-1.47.3.jar",
+            "MD5": "0c7e1f71ab4cabe6abd683946e2e4611"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -174,36 +327,36 @@
           }
         },
         {
-          "id": "상옵쉐이더.zip",
-          "name": "상옵쉐이더.zip",
+          "id": "상옵쉐이더[Rethinking Voxels].zip",
+          "name": "상옵쉐이더[Rethinking Voxels].zip",
           "type": "File",
           "artifact": {
             "size": 8301317,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%EC%83%81%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%EC%83%81%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94[Rethinking%20Voxels].zip",
             "MD5": "f77fadf6045e18bab72343ba75438c41",
-            "path": "shaderpacks/상옵쉐이더.zip"
+            "path": "shaderpacks/상옵쉐이더[Rethinking Voxels].zip"
           }
         },
         {
-          "id": "중옵쉐이더.zip",
-          "name": "중옵쉐이더.zip",
+          "id": "중옵쉐이더[Complementary Unbound].zip",
+          "name": "중옵쉐이더[Complementary Unbound].zip",
           "type": "File",
           "artifact": {
             "size": 456332,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%EC%A4%91%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%EC%A4%91%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94[Complementary%20Unbound].zip",
             "MD5": "576ef06da170458879f3a03e685d487a",
-            "path": "shaderpacks/중옵쉐이더.zip"
+            "path": "shaderpacks/중옵쉐이더[Complementary Unbound].zip"
           }
         },
         {
-          "id": "하옵쉐이더.zip",
-          "name": "하옵쉐이더.zip",
+          "id": "하옵쉐이더[BSL Shaders].zip",
+          "name": "하옵쉐이더[BSL Shaders].zip",
           "type": "File",
           "artifact": {
             "size": 1124960,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%ED%95%98%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/shaderpacks/%ED%95%98%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94[BSL%20Shaders].zip",
             "MD5": "3fcde69c80272216987dc64f91d13c3f",
-            "path": "shaderpacks/하옵쉐이더.zip"
+            "path": "shaderpacks/하옵쉐이더[BSL Shaders].zip"
           }
         }
       ]
