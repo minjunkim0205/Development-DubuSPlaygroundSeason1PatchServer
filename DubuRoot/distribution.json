@@ -204,13 +204,13 @@
           }
         },
         {
-          "id": "com.dubu.quitondisconnect:quit-on-disconnect:1.0.1@jar",
+          "id": "com.dubu.quitondisconnect:quit-on-disconnect:1.1.0@jar",
           "name": "Quit On Disconnect",
           "type": "FabricMod",
           "artifact": {
-            "size": 4407,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/QuitOnDisconnect-1.0.1.jar",
-            "MD5": "3f27a0c956961120845904fd5d48a559"
+            "size": 7902,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/fabricmods/optionalon/QuitOnDisconnect-1.1.0.jar",
+            "MD5": "7a51de3108dbd09fdb675be3f0605fb5"
           },
           "required": {
             "value": false
@@ -313,6 +313,146 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "betterf3.json",
+          "name": "betterf3.json",
+          "type": "File",
+          "artifact": {
+            "size": 1606,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/betterf3.json",
+            "path": "config/betterf3.json"
+          }
+        },
+        {
+          "id": "chat_heads.json5",
+          "name": "chat_heads.json5",
+          "type": "File",
+          "artifact": {
+            "size": 277,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/chat_heads.json5",
+            "path": "config/chat_heads.json5"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 329,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/iris.properties",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "modmenu.json",
+          "name": "modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 843,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/modmenu.json",
+            "path": "config/modmenu.json"
+          }
+        },
+        {
+          "id": "sodium-options.json",
+          "name": "sodium-options.json",
+          "type": "File",
+          "artifact": {
+            "size": 743,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/sodium-options.json",
+            "path": "config/sodium-options.json"
+          }
+        },
+        {
+          "id": "soundphysics.properties",
+          "name": "soundphysics.properties",
+          "type": "File",
+          "artifact": {
+            "size": 5104,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/sound_physics_remastered/soundphysics.properties",
+            "path": "config/sound_physics_remastered/soundphysics.properties"
+          }
+        },
+        {
+          "id": "spa_packs.json",
+          "name": "spa_packs.json",
+          "type": "File",
+          "artifact": {
+            "size": 352,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/spa_packs.json",
+            "path": "config/spa_packs.json"
+          }
+        },
+        {
+          "id": "status-effect-bars.json",
+          "name": "status-effect-bars.json",
+          "type": "File",
+          "artifact": {
+            "size": 666,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/status-effect-bars.json",
+            "path": "config/status-effect-bars.json"
+          }
+        },
+        {
+          "id": "voicechat-client.properties",
+          "name": "voicechat-client.properties",
+          "type": "File",
+          "artifact": {
+            "size": 5062,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/voicechat/voicechat-client.properties",
+            "path": "config/voicechat/voicechat-client.properties"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 3921,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/xaero/minimap/profiles/default.cfg",
+            "path": "config/xaero/minimap/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "default.cfg.txt",
+          "name": "default.cfg.txt",
+          "type": "File",
+          "artifact": {
+            "size": 684,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+            "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+          }
+        },
+        {
+          "id": "default.cfg",
+          "name": "default.cfg",
+          "type": "File",
+          "artifact": {
+            "size": 1619,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/xaero/world-map/profiles/default.cfg",
+            "path": "config/xaero/world-map/profiles/default.cfg"
+          }
+        },
+        {
+          "id": "xaerohud.txt",
+          "name": "xaerohud.txt",
+          "type": "File",
+          "artifact": {
+            "size": 122,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/config/xaerohud.txt",
+            "path": "config/xaerohud.txt"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 7838,
+            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/options.txt",
+            "path": "options.txt"
           }
         },
         {
