@@ -456,17 +456,6 @@
           }
         },
         {
-          "id": "§6Immersive§8_§6Interfaces§8.zip",
-          "name": "§6Immersive§8_§6Interfaces§8.zip",
-          "type": "File",
-          "artifact": {
-            "size": 1195419,
-            "url": "http://minjunkim0205.iptime.org:9090/servers/DubuSPlayground-26.2/files/resourcepacks/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
-            "MD5": "99cc6588027bd10150073c3fde01d89a",
-            "path": "resourcepacks/§6Immersive§8_§6Interfaces§8.zip"
-          }
-        },
-        {
           "id": "상옵쉐이더[Rethinking Voxels].zip",
           "name": "상옵쉐이더[Rethinking Voxels].zip",
           "type": "File",
